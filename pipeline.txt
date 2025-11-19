@@ -1,0 +1,21 @@
+Script:
+
+pipeline{
+    agent any //pas de machine
+    stages {
+        stage("Git connection"){
+          steps{
+     git branch: 'main', url:'lien git le nom pythonTest.git'
+          }
+    
+}
+         stage("execution"){
+            steps{ bat'python main.py'}
+   
+
+}
+
+}
+
+
+}
